@@ -6,12 +6,12 @@ import atelier from "@/assets/atelier.jpg";
 
 // Exemples visuels — à remplacer par les vraies réalisations de l’entreprise.
 export const PORTFOLIO = [
-  { image: SERVICES[1].image, title: "Bâche de façade grand format", category: "Signalétique", span: "md:col-span-2 md:row-span-2" },
-  { image: SERVICES[3].image, title: "Papeterie de marque", category: "Identité visuelle", span: "" },
-  { image: SERVICES[4].image, title: "Série d’affiches événementielles", category: "Affiches", span: "" },
-  { image: SERVICES[2].image, title: "Collection textile personnalisée", category: "Textile", span: "md:col-span-2" },
-  { image: SERVICES[5].image, title: "Stand salon et kakémonos", category: "Salon", span: "" },
-  { image: SERVICES[0].image, title: "Cartes et brochures", category: "Supports imprimés", span: "" },
+  { image: SERVICES[1]!.image, title: "Bâche de façade grand format", category: "Signalétique", span: "md:col-span-2 md:row-span-2" },
+  { image: SERVICES[3]!.image, title: "Papeterie de marque", category: "Identité visuelle", span: "" },
+  { image: SERVICES[4]!.image, title: "Série d’affiches événementielles", category: "Affiches", span: "" },
+  { image: SERVICES[2]!.image, title: "Collection textile personnalisée", category: "Textile", span: "md:col-span-2" },
+  { image: SERVICES[5]!.image, title: "Stand salon et kakémonos", category: "Salon", span: "" },
+  { image: SERVICES[0]!.image, title: "Cartes et brochures", category: "Supports imprimés", span: "" },
   { image: hero, title: "Kit de communication complet", category: "Supports imprimés", span: "md:col-span-2" },
   { image: atelier, title: "Impression grand format en atelier", category: "Production", span: "" },
 ];

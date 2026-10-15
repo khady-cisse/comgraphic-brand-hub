@@ -4,7 +4,8 @@ import { DevisForm } from "@/components/site/DevisForm";
 import { CONTACT } from "@/lib/site";
 
 export const Route = createFileRoute("/contact")({
-  validateSearch: (s: Record<string, unknown>) => ({ service: typeof s.service === "string" ? s.service : undefined }),
+  validateSearch: (s: Record<string, unknown>): { service?: string } =>
+    typeof s["service"] === "string" ? { service: s["service"] } : {},
   head: () => ({
     meta: [
       { title: "Contact & devis — ComGraphic Dakar" },

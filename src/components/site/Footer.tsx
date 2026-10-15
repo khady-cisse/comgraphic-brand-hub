@@ -19,13 +19,13 @@ export function Footer() {
         <div>
           <h3 className="text-sm font-bold uppercase tracking-widest text-sun">Navigation</h3>
           <ul className="mt-5 space-y-3 text-sm">
-            {[
+            {([
               ["/", "Accueil"],
               ["/services", "Services"],
               ["/realisations", "Réalisations"],
               ["/a-propos", "À propos"],
               ["/contact", "Contact"],
-            ].map(([to, l]) => (
+            ] as const).map(([to, l]) => (
               <li key={to}>
                 <Link to={to} className="link-underline text-ink-foreground/80 hover:text-ink-foreground">{l}</Link>
               </li>

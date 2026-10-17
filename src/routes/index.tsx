@@ -42,10 +42,9 @@ function Index() {
             </div>
           </div>
           <div className="relative lg:col-span-6">
-            <div className="absolute -right-16 -top-12 h-[125%] w-[115%] bg-primary lg:-right-24 lg:rounded-l-[10rem]" style={{ borderRadius: "58% 42% 45% 55% / 55% 48% 52% 45%" }} aria-hidden />
-            <div className="absolute -left-8 bottom-2 h-20 w-36 rounded-full bg-sun" aria-hidden />
-            <div className="absolute -left-4 top-6 h-16 w-16 rounded-full bg-magenta/80" aria-hidden />
-            <img src={hero} alt="Cartes de visite, brochures, casquette et mug imprimés aux couleurs ComGraphic" width={1600} height={1200} className="relative aspect-[4/3] w-full object-contain drop-shadow-soft" />
+            <div className="absolute -left-8 -bottom-4 h-24 w-44 rounded-full bg-sun" aria-hidden />
+            <div className="absolute -left-6 -top-6 h-16 w-16 rounded-full bg-magenta" aria-hidden />
+            <img src={hero} alt="Kakémono, brochure, casquette, mug et cartes de visite imprimés aux couleurs ComGraphic" width={1024} height={768} className="relative aspect-[4/3] w-full object-cover shadow-soft" style={{ borderRadius: "46% 54% 52% 48% / 50% 46% 54% 50%" }} />
           </div>
         </div>
       </section>

@@ -1,4 +1,3 @@
-import { Link } from "@tanstack/react-router";
 import { MapPin, Mail, Phone } from "lucide-react";
 import logo from "@/assets/comgraphic-logo.png.asset.json";
 import { CONTACT, SERVICES } from "@/lib/site";
@@ -20,14 +19,14 @@ export function Footer() {
           <h3 className="text-sm font-bold uppercase tracking-widest text-sun">Navigation</h3>
           <ul className="mt-5 space-y-3 text-sm">
             {([
-              ["/", "Accueil"],
-              ["/services", "Services"],
-              ["/realisations", "Réalisations"],
-              ["/a-propos", "À propos"],
-              ["/contact", "Contact"],
-            ] as const).map(([to, l]) => (
-              <li key={to}>
-                <Link to={to} className="link-underline text-ink-foreground/80 hover:text-ink-foreground">{l}</Link>
+              ["#", "Accueil"],
+              ["#services", "Services"],
+              ["#realisations", "Réalisations"],
+              ["#a-propos", "À propos"],
+              ["#contact", "Contact"],
+            ] as const).map(([href, l]) => (
+              <li key={href}>
+                <a href={href} className="link-underline text-ink-foreground/80 hover:text-ink-foreground">{l}</a>
               </li>
             ))}
           </ul>
@@ -37,7 +36,7 @@ export function Footer() {
           <ul className="mt-5 space-y-3 text-sm text-ink-foreground/80">
             {SERVICES.map((s) => (
               <li key={s.slug}>
-                <Link to="/services" hash={s.slug} className="link-underline hover:text-ink-foreground">{s.title}</Link>
+                <a href={`#${s.slug}`} className="link-underline hover:text-ink-foreground">{s.title}</a>
               </li>
             ))}
           </ul>

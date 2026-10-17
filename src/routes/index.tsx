@@ -22,30 +22,29 @@ export const Route = createFileRoute("/")({
 function Index() {
   return (
     <>
-      <section className="relative overflow-hidden">
+      <section className="relative overflow-hidden bg-background">
         <div className="mx-auto grid max-w-7xl items-center gap-12 px-5 pb-20 pt-14 lg:grid-cols-12 lg:px-8 lg:pt-20">
           <div className="lg:col-span-6">
-            <p className="text-sm font-bold uppercase tracking-[0.2em] text-primary">Impression · Design · Publicité</p>
-            <h1 className="mt-5 text-5xl font-extrabold leading-[1.02] md:text-7xl">
+            <h1 className="text-5xl font-extrabold leading-[1.05] text-ink md:text-6xl lg:text-7xl">
               Votre communication,{" "}
-              <span className="text-magenta">notre passion.</span>
+              <span className="text-magenta">notre passion&nbsp;!</span>
             </h1>
             <p className="mt-6 max-w-xl text-lg leading-relaxed text-muted-foreground">
-              ComGraphic accompagne entreprises, indépendants et associations dans leurs projets d’impression et de communication visuelle au Sénégal — de l’idée au support fini.
+              ComGraphic vous accompagne dans tous vos projets d’impression et de communication visuelle au Sénégal. Qualité, créativité et respect des délais garantis.
             </p>
             <div className="mt-9 flex flex-wrap gap-4">
-              <Link to="/contact" className="group inline-flex items-center gap-2 rounded-full bg-magenta px-7 py-4 font-semibold text-magenta-foreground transition-transform hover:-translate-y-0.5">
-                Demander un devis <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
+              <Link to="/services" className="group inline-flex items-center gap-2 rounded-full bg-primary px-7 py-4 font-semibold text-primary-foreground shadow-soft transition-transform hover:-translate-y-0.5">
+                Découvrir nos services <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
               </Link>
-              <Link to="/services" className="inline-flex items-center gap-2 rounded-full border-2 border-primary px-7 py-4 font-semibold text-primary transition-colors hover:bg-primary hover:text-primary-foreground">
-                Découvrir nos services
+              <Link to="/contact" className="inline-flex items-center gap-2 rounded-full border-2 border-primary bg-background px-7 py-4 font-semibold text-primary transition-colors hover:bg-primary hover:text-primary-foreground">
+                <Phone className="h-4 w-4" /> Nous contacter
               </Link>
             </div>
           </div>
           <div className="relative lg:col-span-6">
-            <div className="absolute -right-24 -top-10 h-[115%] w-[120%] rounded-[3rem] bg-primary/90 lg:rounded-l-[6rem]" aria-hidden />
-            <div className="absolute -bottom-6 left-6 h-24 w-40 rounded-full bg-sun" aria-hidden />
-            <img src={hero} alt="Cartes de visite, brochures, dépliants et kakémono imprimés aux couleurs vives" width={1600} height={1200} className="relative aspect-[4/3] w-full rounded-3xl object-cover shadow-soft" />
+            <div className="absolute -left-8 -bottom-4 h-24 w-44 rounded-full bg-sun" aria-hidden />
+            <div className="absolute -left-6 -top-6 h-16 w-16 rounded-full bg-magenta" aria-hidden />
+            <img src={hero} alt="Kakémono, brochure, casquette, mug et cartes de visite imprimés aux couleurs ComGraphic" width={1024} height={768} className="relative aspect-[4/3] w-full object-cover shadow-soft" style={{ borderRadius: "46% 54% 52% 48% / 50% 46% 54% 50%" }} />
           </div>
         </div>
       </section>

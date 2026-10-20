@@ -83,8 +83,8 @@
 @utility cmyk-bar { background: var(--cmyk-bar); }
 @utility shadow-soft { box-shadow: var(--shadow-soft); }
 .hero-artwork {
-  -webkit-mask-image: linear-gradient(90deg, transparent 0%, #000 24%);
-  mask-image: linear-gradient(90deg, transparent 0%, #000 24%);
+  -webkit-mask-image: linear-gradient(90deg, transparent 18%, rgba(0, 0, 0, 0.15) 30%, rgba(0, 0, 0, 0.72) 43%, #000 55%);
+  mask-image: linear-gradient(90deg, transparent 18%, rgba(0, 0, 0, 0.15) 30%, rgba(0, 0, 0, 0.72) 43%, #000 55%);
 }
 @utility link-underline {
   background-image: linear-gradient(currentColor, currentColor);

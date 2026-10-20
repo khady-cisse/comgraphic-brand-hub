@@ -29,7 +29,7 @@ function Index() {
         <div className="absolute inset-y-0 right-0 hidden w-[46%] lg:block">
           <img src={hero} alt="Kakémono, brochure, casquette, mug et cartes de visite imprimés aux couleurs ComGraphic" width={1024} height={1024} className="h-full w-full object-cover" />
         </div>
-        <div className="mx-auto grid max-w-7xl items-center gap-12 px-5 pb-20 pt-14 lg:grid-cols-12 lg:px-8 lg:pt-20">
+        <div className="mx-auto max-w-7xl px-5 pt-14 lg:grid lg:grid-cols-12 lg:items-center lg:gap-12 lg:px-8 lg:pb-20 lg:pt-20">
           <div className="lg:col-span-6">
             <h1 className="text-5xl font-extrabold leading-[1.05] text-ink md:text-6xl xl:text-7xl">
               Votre communication,{" "}
@@ -47,9 +47,9 @@ function Index() {
               </a>
             </div>
           </div>
-          <div className="lg:col-span-6 lg:hidden">
-            <img src={hero} alt="Kakémono, brochure, casquette, mug et cartes de visite imprimés aux couleurs ComGraphic" width={1024} height={1024} className="aspect-square w-full rounded-3xl object-cover shadow-soft" />
-          </div>
+        </div>
+        <div className="mt-10 lg:hidden">
+          <img src={hero} alt="Kakémono, brochure, casquette, mug et cartes de visite imprimés aux couleurs ComGraphic" width={1024} height={1024} className="w-full object-cover" />
         </div>
       </section>
 

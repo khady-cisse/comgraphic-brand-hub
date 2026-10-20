@@ -25,7 +25,7 @@ export const Route = createFileRoute("/")({
 function Index() {
   return (
     <>
-      <section className="hero-composition relative isolate min-h-[780px] overflow-hidden bg-[#0878df] lg:min-h-[595px]">
+      <section className="hero-composition relative isolate min-h-[780px] overflow-hidden lg:min-h-[595px]">
         <img
           src={hero}
           alt="Kakémono, brochure, casquette, mug et cartes de visite imprimés aux couleurs ComGraphic"

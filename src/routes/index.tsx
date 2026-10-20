@@ -25,25 +25,20 @@ export const Route = createFileRoute("/")({
 function Index() {
   return (
     <>
-      <section className="hero-composition relative isolate min-h-[780px] overflow-hidden lg:min-h-[595px]">
-        <img
-          src={hero}
-          alt="Kakémono, brochure, casquette, mug et cartes de visite imprimés aux couleurs ComGraphic"
-          width={1024}
-          height={768}
-          className="hero-composition-image absolute bottom-0 right-0 h-[32%] w-full object-contain object-bottom lg:inset-y-0 lg:right-[-6%] lg:h-full lg:w-[68%] lg:object-right"
-        />
-        <div className="hero-composition-wash absolute inset-0" aria-hidden="true" />
-        <div className="relative z-10 mx-auto flex min-h-[780px] max-w-7xl items-start px-5 pb-10 pt-12 lg:min-h-[595px] lg:items-center lg:px-8 lg:py-16">
-          <div className="max-w-[570px] lg:w-[52%]">
-            <h1 className="text-[clamp(3.1rem,4.4vw,4rem)] font-black leading-[0.9] tracking-[-0.055em] text-ink">
-              Votre communication,
-              <span className="mt-2 block text-magenta">notre passion !</span>
+      <section className="relative overflow-hidden bg-background lg:min-h-[500px]">
+        <div className="hero-artwork absolute inset-y-0 right-0 hidden w-[46%] lg:block">
+          <img src={hero} alt="Kakémono, brochure, casquette, mug et cartes de visite imprimés aux couleurs ComGraphic" width={1024} height={1024} className="h-full w-full object-contain object-right" />
+        </div>
+        <div className="mx-auto max-w-7xl px-5 pt-12 lg:grid lg:min-h-[500px] lg:grid-cols-12 lg:items-center lg:gap-12 lg:px-8 lg:py-12">
+          <div className="lg:col-span-6">
+            <h1 className="text-5xl font-extrabold leading-[1.05] text-ink md:text-6xl xl:text-6xl">
+              Votre communication,{" "}
+              <span className="text-magenta">notre passion&nbsp;!</span>
             </h1>
-            <p className="mt-7 max-w-xl text-lg leading-relaxed text-muted-foreground">
+            <p className="mt-6 max-w-xl text-lg leading-relaxed text-muted-foreground">
               ComGraphic vous accompagne dans tous vos projets d’impression et de communication visuelle au Sénégal. Qualité, créativité et respect des délais garantis.
             </p>
-            <div className="mt-8 flex flex-wrap gap-4">
+            <div className="mt-9 flex flex-wrap gap-4">
               <a href="#services" className="group inline-flex items-center gap-2 rounded-full bg-primary px-7 py-4 font-semibold text-primary-foreground shadow-soft transition-transform hover:-translate-y-0.5">
                 Découvrir nos services <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
               </a>
@@ -52,6 +47,9 @@ function Index() {
               </a>
             </div>
           </div>
+        </div>
+        <div className="mt-8 lg:hidden">
+          <img src={hero} alt="Kakémono, brochure, casquette, mug et cartes de visite imprimés aux couleurs ComGraphic" width={1024} height={1024} className="w-full object-cover" />
         </div>
       </section>
 

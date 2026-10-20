@@ -1,4 +1,3 @@
-import { Link } from "@tanstack/react-router";
 import { ArrowRight, Check } from "lucide-react";
 import type { Service } from "@/lib/site";
 import { Reveal } from "./Reveal";
@@ -45,17 +44,10 @@ export function ServiceRow({ service, index, detailed = false }: { service: Serv
               <p className="mt-5 text-sm text-muted-foreground"><span className="font-semibold text-foreground">Pour qui ? </span>{service.publics}</p>
             </>
           )}
-          {detailed ? (
-            <Link to="/contact" search={{ service: service.title }} className="group mt-8 inline-flex items-center gap-2 font-semibold text-primary">
-              <span className="link-underline">Demander un devis</span>
-              <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
-            </Link>
-          ) : (
-            <Link to="/services" hash={service.slug} className="group mt-8 inline-flex items-center gap-2 font-semibold text-primary">
-              <span className="link-underline">Découvrir ce service</span>
-              <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
-            </Link>
-          )}
+          <a href="#contact" className="group mt-8 inline-flex items-center gap-2 font-semibold text-primary">
+            <span className="link-underline">Demander un devis</span>
+            <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
+          </a>
         </Reveal>
       </div>
     </article>

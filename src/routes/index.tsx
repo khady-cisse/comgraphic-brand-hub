@@ -53,22 +53,6 @@ function Index() {
             <div className="absolute -left-8 -bottom-4 h-24 w-44 rounded-full bg-sun" aria-hidden />
             <div className="absolute -left-6 -top-6 h-16 w-16 rounded-full bg-magenta" aria-hidden />
             <img src={hero} alt="Kakémono, brochure, casquette, mug et cartes de visite imprimés aux couleurs ComGraphic" width={1024} height={768} className="relative aspect-[4/3] w-full object-cover shadow-soft" style={{ borderRadius: "46% 54% 52% 48% / 50% 46% 54% 50%" }} />
-            <div className="absolute -bottom-6 right-0 hidden w-64 rounded-2xl bg-card p-5 shadow-soft sm:block lg:-right-6">
-              <ul className="space-y-3 text-sm font-semibold text-foreground">
-                <li className="flex items-start gap-3">
-                  <MapPin className="mt-0.5 h-4 w-4 shrink-0 text-magenta" />
-                  <span>Basé à Camberene<br />Dakar – Sénégal</span>
-                </li>
-                <li className="flex items-center gap-3">
-                  <Mail className="h-4 w-4 shrink-0 text-magenta" />
-                  <a className="link-underline break-all" href={`mailto:${CONTACT.email}`}>{CONTACT.email}</a>
-                </li>
-                <li className="flex items-center gap-3">
-                  <Phone className="h-4 w-4 shrink-0 text-magenta" />
-                  <a className="link-underline" href={CONTACT.phoneHref}>{CONTACT.phone}</a>
-                </li>
-              </ul>
-            </div>
           </div>
         </div>
       </section>

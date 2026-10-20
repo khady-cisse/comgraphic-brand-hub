@@ -27,7 +27,7 @@ function Index() {
     <>
       <section className="relative overflow-hidden bg-background">
         <div className="absolute inset-y-0 right-0 hidden w-[46%] lg:block">
-          <img src={hero} alt="Kakémono, brochure, casquette, mug et cartes de visite imprimés aux couleurs ComGraphic" width={1200} height={912} className="h-full w-full object-cover" />
+          <img src={hero} alt="Kakémono, brochure, casquette, mug et cartes de visite imprimés aux couleurs ComGraphic" width={1024} height={1024} className="h-full w-full object-cover" />
         </div>
         <div className="mx-auto grid max-w-7xl items-center gap-12 px-5 pb-20 pt-14 lg:grid-cols-12 lg:px-8 lg:pt-20">
           <div className="lg:col-span-6">
@@ -48,7 +48,7 @@ function Index() {
             </div>
           </div>
           <div className="lg:col-span-6 lg:hidden">
-            <img src={hero} alt="Kakémono, brochure, casquette, mug et cartes de visite imprimés aux couleurs ComGraphic" width={1200} height={912} className="aspect-[4/3] w-full rounded-3xl object-cover shadow-soft" />
+            <img src={hero} alt="Kakémono, brochure, casquette, mug et cartes de visite imprimés aux couleurs ComGraphic" width={1024} height={1024} className="aspect-square w-full rounded-3xl object-cover shadow-soft" />
           </div>
         </div>
       </section>

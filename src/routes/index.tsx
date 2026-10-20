@@ -31,7 +31,7 @@ function Index() {
         </div>
         <div className="mx-auto grid max-w-7xl items-center gap-12 px-5 pb-20 pt-14 lg:grid-cols-12 lg:px-8 lg:pt-20">
           <div className="lg:col-span-6">
-            <h1 className="text-5xl font-extrabold leading-[1.05] text-ink md:text-6xl lg:text-7xl">
+            <h1 className="text-5xl font-extrabold leading-[1.05] text-ink md:text-6xl xl:text-7xl">
               Votre communication,{" "}
               <span className="text-magenta">notre passion&nbsp;!</span>
             </h1>

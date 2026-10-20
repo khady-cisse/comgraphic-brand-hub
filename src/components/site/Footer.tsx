@@ -1,5 +1,5 @@
 import { MapPin, Mail, Phone } from "lucide-react";
-import logo from "@/assets/comgraphic-logo.png.asset.json";
+import logo from "@/assets/comgraphic-logo.png";
 import { CONTACT, SERVICES } from "@/lib/site";
 
 export function Footer() {
@@ -9,7 +9,7 @@ export function Footer() {
       <div className="mx-auto grid max-w-7xl gap-12 px-5 py-16 md:grid-cols-2 lg:grid-cols-4 lg:px-8">
         <div>
           <div className="inline-block rounded-lg bg-background p-3">
-            <img src={logo.url} alt="ComGraphic" className="h-10 w-auto" loading="lazy" width={150} height={50} />
+            <img src={logo} alt="ComGraphic" className="h-10 w-auto" loading="lazy" width={170} height={58} />
           </div>
           <p className="mt-5 text-sm leading-relaxed text-ink-foreground/70">
             Impression, création graphique et communication visuelle à Dakar. Nous donnons forme à vos idées, du logo à la bâche grand format.
@@ -52,7 +52,7 @@ export function Footer() {
       </div>
       <div className="border-t border-ink-foreground/10">
         <p className="mx-auto max-w-7xl px-5 py-6 text-xs text-ink-foreground/60 lg:px-8">
-          © {new Date().getFullYear()} ComGraphic — Communiquer graphiquement bien !
+          © {new Date().getFullYear()} NEJ Digital — Communiquer graphiquement bien !
         </p>
       </div>
     </footer>

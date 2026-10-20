@@ -82,6 +82,14 @@
 
 @utility cmyk-bar { background: var(--cmyk-bar); }
 @utility shadow-soft { box-shadow: var(--shadow-soft); }
+.hero-composition-wash {
+  background: linear-gradient(180deg, #fffdfa 0%, rgba(255, 253, 250, 0.98) 47%, rgba(255, 253, 250, 0.74) 62%, rgba(255, 253, 250, 0) 86%);
+}
+@media (min-width: 1024px) {
+  .hero-composition-wash {
+    background: linear-gradient(90deg, #fffdfa 0%, #fffdfa 34%, rgba(255, 253, 250, 0.97) 45%, rgba(255, 253, 250, 0.68) 56%, rgba(255, 253, 250, 0.08) 73%, rgba(255, 253, 250, 0) 84%);
+  }
+}
 @utility link-underline {
   background-image: linear-gradient(currentColor, currentColor);
   background-size: 0% 2px;

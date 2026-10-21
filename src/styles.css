@@ -82,9 +82,42 @@
 
 @utility cmyk-bar { background: var(--cmyk-bar); }
 @utility shadow-soft { box-shadow: var(--shadow-soft); }
+.hero-shell {
+  background: linear-gradient(180deg, #f8f8f8 0%, #f1f1f1 100%);
+}
+
 .hero-artwork {
-  -webkit-mask-image: linear-gradient(90deg, transparent 18%, rgba(0, 0, 0, 0.15) 30%, rgba(0, 0, 0, 0.72) 43%, #000 55%);
-  mask-image: linear-gradient(90deg, transparent 18%, rgba(0, 0, 0, 0.15) 30%, rgba(0, 0, 0, 0.72) 43%, #000 55%);
+  position: relative;
+  overflow: hidden;
+  border-radius: 28px;
+}
+
+.hero-artwork__panel {
+  display: none;
+}
+
+.hero-artwork img {
+  position: relative;
+  display: block;
+  z-index: 1;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  object-position: center center;
+  filter: drop-shadow(0 18px 26px rgba(8, 48, 95, 0.12));
+  margin-left: 0;
+  -webkit-mask-image: none;
+  mask-image: none;
+  transform: none;
+}
+
+@media (max-width: 1024px) {
+  .hero-artwork {
+    width: 100%;
+    max-width: none;
+    margin-top: 1rem;
+    border-radius: 26px;
+  }
 }
 @utility link-underline {
   background-image: linear-gradient(currentColor, currentColor);

@@ -25,33 +25,38 @@ export const Route = createFileRoute("/")({
 function Index() {
   return (
     <>
-      <section className="relative overflow-hidden bg-background lg:min-h-[500px]">
-        <div className="hero-artwork absolute inset-y-0 right-0 hidden w-[46%] lg:block">
-          <img src={hero} alt="Kakémono, brochure, casquette, mug et cartes de visite imprimés aux couleurs ComGraphic" width={1024} height={1024} className="h-full w-full object-contain object-right" />
-        </div>
-        <div className="mx-auto max-w-7xl px-5 pt-12 lg:grid lg:min-h-[500px] lg:grid-cols-12 lg:items-center lg:gap-12 lg:px-8 lg:py-12">
+      <section className="hero-shell relative overflow-hidden bg-background lg:min-h-[500px]">
+        <div className="cmyk-bar absolute inset-x-0 top-0 h-1.5" />
+        <div className="relative z-10 mx-auto grid max-w-7xl items-center gap-10 px-5 pt-12 lg:min-h-[500px] lg:grid-cols-12 lg:gap-12 lg:px-8 lg:py-12">
           <div className="lg:col-span-6">
-            <h1 className="text-5xl font-extrabold leading-[1.05] text-ink md:text-6xl xl:text-6xl">
+            <h1 className="max-w-[560px] text-5xl font-extrabold leading-[0.92] tracking-[-0.06em] text-ink md:text-6xl xl:text-[5.4rem]">
               Votre communication,{" "}
-              <span className="text-magenta">notre passion&nbsp;!</span>
+              <span className="block text-magenta">notre passion&nbsp;!</span>
             </h1>
-            <p className="mt-6 max-w-xl text-lg leading-relaxed text-muted-foreground">
+            <p className="mt-6 max-w-[620px] text-lg leading-relaxed text-muted-foreground md:text-[1.15rem]">
               ComGraphic vous accompagne dans tous vos projets d’impression et de communication visuelle au Sénégal. Qualité, créativité et respect des délais garantis.
             </p>
-            <div className="mt-9 flex flex-wrap gap-4">
-              <a href="#services" className="group inline-flex items-center gap-2 rounded-full bg-primary px-7 py-4 font-semibold text-primary-foreground shadow-soft transition-transform hover:-translate-y-0.5">
-                Découvrir nos services <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
-              </a>
-              <a href="#contact" className="inline-flex items-center gap-2 rounded-full border-2 border-primary bg-background px-7 py-4 font-semibold text-primary transition-colors hover:bg-primary hover:text-primary-foreground">
-                <Phone className="h-4 w-4" /> Nous contacter
-              </a>
+          </div>
+
+          <div className="pointer-events-none lg:col-span-6">
+            <div className="hero-artwork ml-auto aspect-square w-full max-w-[620px] lg:aspect-auto lg:h-[500px]">
+              <div className="hero-artwork__panel" />
+              <img src={hero} alt="Kakémono, brochure, casquette, mug et cartes de visite imprimés aux couleurs ComGraphic" width={1024} height={1024} className="h-full w-full object-contain object-right" />
             </div>
           </div>
         </div>
-        <div className="mt-8 lg:hidden">
-          <img src={hero} alt="Kakémono, brochure, casquette, mug et cartes de visite imprimés aux couleurs ComGraphic" width={1024} height={1024} className="w-full object-cover" />
-        </div>
       </section>
+
+      <nav aria-label="Actions principales" className="relative z-20 -mt-16 bg-transparent px-5 py-8">
+        <div className="mx-auto flex w-fit max-w-full flex-wrap justify-center gap-4 rounded-3xl border border-border bg-card p-4 shadow-soft">
+          <a href="#services" className="group inline-flex items-center gap-2 rounded-full bg-primary px-7 py-4 font-semibold text-primary-foreground shadow-soft transition-transform hover:-translate-y-0.5">
+            Découvrir nos services <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
+          </a>
+          <a href="#contact" className="inline-flex items-center gap-2 rounded-full border-2 border-primary bg-background px-7 py-4 font-semibold text-primary transition-colors hover:bg-primary hover:text-primary-foreground">
+            <Phone className="h-4 w-4" /> Nous contacter
+          </a>
+        </div>
+      </nav>
 
       <section id="services" className="mx-auto max-w-7xl scroll-mt-24 px-5 pt-16 lg:px-8">
         <Reveal className="max-w-3xl">

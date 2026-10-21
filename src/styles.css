@@ -82,41 +82,13 @@
 
 @utility cmyk-bar { background: var(--cmyk-bar); }
 @utility shadow-soft { box-shadow: var(--shadow-soft); }
-.hero-shell {
-  background: linear-gradient(180deg, #f8f8f8 0%, #f1f1f1 100%);
+.hero-composition-wash {
+  background: linear-gradient(#fffdfa 0%, #fffdfafa 47%, #fffdfabd 62%, #fffdfa00 86%);
 }
 
-.hero-artwork {
-  position: relative;
-  overflow: hidden;
-  border-radius: 28px;
-}
-
-.hero-artwork__panel {
-  display: none;
-}
-
-.hero-artwork img {
-  position: relative;
-  display: block;
-  z-index: 1;
-  width: 100%;
-  height: 100%;
-  object-fit: contain;
-  object-position: center center;
-  filter: drop-shadow(0 18px 26px rgba(8, 48, 95, 0.12));
-  margin-left: 0;
-  -webkit-mask-image: none;
-  mask-image: none;
-  transform: none;
-}
-
-@media (max-width: 1024px) {
-  .hero-artwork {
-    width: 100%;
-    max-width: none;
-    margin-top: 1rem;
-    border-radius: 26px;
+@media (min-width: 1024px) {
+  .hero-composition-wash {
+    background: linear-gradient(90deg, #fffdfa 0% 34%, #fffdfaf7 45%, #fffdfaad 56%, #fffdfa14 73%, #fffdfa00 84%);
   }
 }
 @utility link-underline {

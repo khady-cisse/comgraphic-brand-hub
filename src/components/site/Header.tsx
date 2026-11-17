@@ -15,7 +15,7 @@ export function Header() {
     <header className="sticky top-0 z-50 border-b border-border/60 bg-background/90 backdrop-blur">
       <div className="mx-auto flex h-20 max-w-7xl items-center justify-between gap-6 px-5 lg:px-8">
         <a href="#" className="shrink-0" aria-label="ComGraphic – retour en haut">
-          <img src={logo} alt="ComGraphic – Communiquer graphiquement bien !" className="h-11 w-auto sm:h-14" width={170} height={58} />
+          <img src={logo} alt="ComGraphic – Communiquez graphiquement bien !" className="h-11 w-auto sm:h-14" width={170} height={58} />
         </a>
         <nav className="hidden items-center gap-8 lg:flex" aria-label="Navigation principale">
           {NAV.map((n) => (

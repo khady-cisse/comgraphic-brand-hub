@@ -58,7 +58,7 @@ function Index() {
       <section id="services" className="mx-auto max-w-7xl scroll-mt-24 px-5 pt-16 lg:px-8">
         <Reveal className="max-w-3xl">
           <p className="text-sm font-bold uppercase tracking-[0.2em] text-magenta">Nos services</p>
-          <h2 className="mt-4 text-4xl font-extrabold leading-tight md:text-6xl">Six savoir-faire pour une image qui marque.</h2>
+          <h2 className="mt-4 text-4xl font-extrabold leading-tight md:text-6xl">Onze savoir-faire pour une image qui marque.</h2>
         </Reveal>
         <div className="divide-y divide-border">
           {SERVICES.map((s, i) => <ServiceRow key={s.slug} service={s} index={i} detailed />)}
@@ -79,12 +79,21 @@ function Index() {
         <Reveal><img src={atelier} alt="Graphiste vérifiant des épreuves couleur devant une imprimante grand format" loading="lazy" width={1200} height={1408} className="aspect-[5/6] w-full rounded-3xl object-cover shadow-soft" /></Reveal>
         <Reveal delay={100}>
           <p className="text-sm font-bold uppercase tracking-[0.2em] text-magenta">À propos</p>
-          <h2 className="mt-4 text-4xl font-extrabold leading-tight md:text-5xl">Communiquer graphiquement bien.</h2>
+          <h2 className="mt-4 text-4xl font-extrabold leading-tight md:text-5xl">COMGRAPHIC — Donnez vie à vos idées, valorisez votre image !</h2>
+          <p className="mt-4 text-base font-bold text-primary">
+            Plus de 15 ans d’expérience au service de votre communication.
+          </p>
           <p className="mt-6 text-lg leading-relaxed text-muted-foreground">
-            Basés à Camberene, à Dakar, nous réunissons création graphique et impression sous un même toit. Cela nous permet de suivre chaque projet de près, de conseiller nos clients et de veiller à la qualité du rendu final.
+            Chez COMGRAPHIC, nous transformons vos idées en supports de communication percutants ! Spécialistes de l’impression numérique et du grand format, nous mettons notre expertise, notre créativité et nos équipements performants à votre service pour vous offrir des impressions de haute qualité, aux couleurs éclatantes et aux finitions impeccables.
           </p>
           <p className="mt-4 text-lg leading-relaxed text-muted-foreground">
-            Entreprises, commerces, associations ou particuliers : nous mettons la même exigence dans une carte de visite que dans une bâche grand format.
+            Du papier au textile, nous imprimons sur tous types de supports ! Cartes de visite, flyers, affiches, brochures, banderoles, bâches publicitaires, enseignes, stickers, impressions DTF sur textile et bien plus encore : nous avons la solution adaptée à vos besoins.
+          </p>
+          <p className="mt-4 text-lg leading-relaxed text-muted-foreground">
+            Que vous soyez une entreprise, un commerce, une association ou un particulier, nous vous accompagnons de la conception à la réalisation pour faire de chaque projet une réussite. Qualité, rapidité, créativité et prix compétitifs sont au cœur de nos engagements.
+          </p>
+          <p className="mt-4 text-lg leading-relaxed text-muted-foreground">
+            Avec plus de 15 ans de savoir-faire, faites le choix d’un partenaire qui comprend vos exigences et donne à votre image toute la visibilité qu’elle mérite.
           </p>
         </Reveal>
       </section>

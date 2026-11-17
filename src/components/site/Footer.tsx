@@ -52,7 +52,7 @@ export function Footer() {
       </div>
       <div className="border-t border-ink-foreground/10">
         <p className="mx-auto max-w-7xl px-5 py-6 text-xs text-ink-foreground/60 lg:px-8">
-          © {new Date().getFullYear()} NEJ Digital — Communiquer graphiquement bien !
+          © {new Date().getFullYear()} ComGraphic — Communiquez graphiquement bien !
         </p>
       </div>
     </footer>

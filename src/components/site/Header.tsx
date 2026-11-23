@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { Menu, X, ArrowRight } from "lucide-react";
-import logo from "@/assets/comgraphic-logo.png";
+import logo from "@/assets/comgraphic-logo-official.webp";
 
 const NAV = [
   { href: "#services", label: "Services" },
@@ -15,7 +15,13 @@ export function Header() {
     <header className="sticky top-0 z-50 border-b border-border/60 bg-background/90 backdrop-blur">
       <div className="mx-auto flex h-20 max-w-7xl items-center justify-between gap-6 px-5 lg:px-8">
         <a href="#" className="shrink-0" aria-label="ComGraphic – retour en haut">
-          <img src={logo} alt="ComGraphic – Communiquez graphiquement bien !" className="h-11 w-auto sm:h-14" width={170} height={58} />
+          <img
+            src={logo}
+            alt="ComGraphic – Communiquez graphiquement bien !"
+            className="h-11 w-auto sm:h-14"
+            width={170}
+            height={63}
+          />
         </a>
         <nav className="hidden items-center gap-8 lg:flex" aria-label="Navigation principale">
           {NAV.map((n) => (
@@ -46,7 +52,10 @@ export function Header() {
       </div>
       <div className="cmyk-bar h-1" />
       {open && (
-        <nav className="border-t border-border bg-background px-5 pb-6 pt-2 lg:hidden" aria-label="Menu mobile">
+        <nav
+          className="border-t border-border bg-background px-5 pb-6 pt-2 lg:hidden"
+          aria-label="Menu mobile"
+        >
           {NAV.map((n) => (
             <a
               key={n.href}
